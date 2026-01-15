@@ -2,7 +2,7 @@
     <img width="200" src="https://i.postimg.cc/7PGFgh0k/cute-girl-hacker-operating-laptop-cartoon-vector-icon-illustration-people-technology-isolated-flat.png">
 </p>
 
-<h1 align="center">Hi 👋, I'm Rashi Sansala</h1>
+<h1 align="center">Hi 👋, I'm Sansala Ranadewa</h1>
 <h3 align="center">A passionate About Code | Evolving Through Technology</h3>
 
 <p align="center"> <img src="https://komarev.com/ghpvc/?username=rashisansala22&label=Profile%20views&color=0e75b6&style=flat" alt="rashisansala22" /> </p>
@@ -57,11 +57,11 @@
 
 
 ---
-<h3 align="center">⚙️ &nbsp;GitHub Analytics</h3>
+<!-- <h3 align="center">⚙️ &nbsp;GitHub Analytics</h3>
 
 | ![Aditya's github stats](https://github-readme-stats.vercel.app/api?username=RashiSansala22&show_icons=true&theme=tokyonight) | ![Aditya GitHub Streak](https://github-readme-streak-stats.herokuapp.com/?user=RashiSansala22&theme=tokyonight) |
 | --- | --- |
-| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya664&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=Aditya664&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) |
+| ![Top Langs](https://github-readme-stats.vercel.app/api/top-langs/?username=Aditya664&theme=tokyonight) | ![Github Stars](https://github-readme-stats.vercel.app/api?username=Aditya664&show_icons=true&locale=en&count_private=true&hide_rank=true&custom_title=My%20GitHub%20Stats&disable_animations=true&theme=tokyonight) | -->
 
 
 ---
